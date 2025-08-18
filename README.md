@@ -1,4 +1,4 @@
-# CatalyCode: Complete Functional and Technical Documentation (Final Version)
+# CatalyCode: Functional and Technical Documentation
 
 ## Table of Contents
 
